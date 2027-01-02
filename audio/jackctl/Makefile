@@ -1,7 +1,7 @@
 # Created by: Luc Hondareyte
 
 PORTNAME=	jackctl
-PORTVERSION=	1.1
+PORTVERSION=	1.2
 CATEGORIES=	audio
 
 MAINTAINER=	lhondareyte@isp.net.invalid
@@ -15,7 +15,7 @@ LIB_DEPENDS+=	libjack.so:audio/jack
 USE_GITHUB=	yes
 GH_ACCOUNT=	lhondareyte
 GH_PROJECT=	$(PORTNAME)
-GH_TAGNAME=	1.1
+GH_TAGNAME=	$(PORTVERSION)
 
 PLIST_FILES=    bin/jackctl \
 		share/man/man1/jackctl.1.gz
